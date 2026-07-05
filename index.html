@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+.container img{
+    border-radius: 50%;
+}
+.full{
+  background-image:url(https://wallpaperaccess.com/full/8419976.jpg);
+width: 100%;
+height: 100vh;
+display: flex;
+  /* background-color: rgb(251, 150, 8); */
+}
+.pp{
+  font-size: 30px;
+ background-color: forestgreen;
+  color: white;
+  font-weight: bold;
+  height: 50px;
+  /* margin: 20px; */
+}
+.pop{
+  /* border: 2px solid rgb(243, 234, 234); */
+  /* border-radius: px; */
+  /* margin-left: 10px; */
+
+display:flex ;
+justify-content: space-around;
+align-items: center;
+
+}
+.d{
+  border: 2px solid brown;
+  border-radius: 10px;
+    position: relative;
+    width: 250px;
+    display: inline-block;
+    transition: transform 3s ease-in-out;
+}
+.d:hover{
+  transform:scale(1.5);
+}
+
+.d img{
+  border-radius: 10px;
+  width: 250px;
+  height: 300px;
+  
+}
+.text{
+    position: absolute;
+    bottom: 10px;
+    left: 5px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    color: rgb(244, 252, 244);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+@media screen and (max-width:660px) and (min-width:330px) {
+  .pop{
+  /* border: 2px solid rgb(243, 234, 234); */
+  border-radius: 10px;
+  /* margin-left: 10px; */
+
+display:grid ;
+grid-template-columns: repeat(2,2fr);
+
+}
+.d{
+  border: 2px solid brown;
+  border-radius: 10px;
+  margin: 5PX;
+    position: relative;
+    width: 100px;
+    display: inline-block;
+    margin: 10px;
+
+}
+
+.d img{
+  border-radius: 10px;
+  width: 150px;
+  height: 100px;
+  
+}
+.text{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(244, 252, 244);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+  .i img{
+            width: 150px;
+            height: 200px;
+
+        }
+         p{
+            font-size: 7px;
+        }
+}
+@media screen and (max-width:330px) {
+
+  .pop{
+  /* border: 2px solid rgb(243, 234, 234); */
+  border-radius: 10px;
+  /* margin-left: 10px; */
+
+display:grid ;
+grid-template-columns: repeat(2,2fr);
+
+}
+.d{
+  border: 2px solid brown;
+  border-radius: 10px;
+  margin: 5PX;
+    position: relative;
+    width: 100px;
+    display: inline-block;
+    margin: 10px;
+
+}
+
+.d img{
+  border-radius: 10px;
+  width: 100px;
+  height: 100px;
+  
+}
+.text{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(244, 252, 244);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+  .i img{
+            width: 150px;
+            height: 200px;
+
+        }
+         p{
+            font-size: 7px;
+        }
+}
+
+    </style>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+   <nav class="navbar sticky-top bg-body-tertiary">
+  <div class="container-fluid"   style="background-color: whitesmoke;">
+    <a class="navbar-brand" href="index.html" style="display: flex; align-items: center;">
+      <img src="https://i.pinimg.com/originals/3d/b0/a1/3db0a117639fd3192e3143ba57ae69e0.jpg" alt="Logo" width="65px" class="d-inline-block align-text-top" style="border-radius: 50%;">
+  kerala Gods own Country
+    </a>
+  
+<!-- <nav class="navbar bg-body-tertiary">
+  <div class="container-fluid" >
+    <a class="navbar-brand" href="#">
+      <img src="https://i.pinimg.com/originals/3d/b0/a1/3db0a117639fd3192e3143ba57ae69e0.jpg" alt="Bootstrap" width="58px"  > <div class="right"> <h3>kerala Gods own Country</h3></div>
+      kerala
+    </a> -->
+    
+  <ul class="nav justify-content-end">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="index.html">HOME</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="destination.html">DESTINATION</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="ticket.html" >TICKETS</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link " href="about.html" >ABOUT-US</a>
+  </li>
+</ul>
+
+<!-- <div class="tab-content" id="pills-tabContent">
+  <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0" ></div>
+  <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0"></div>
+  <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0"></div>
+  <div class="tab-pane fade" id="pills-disabled" role="tabpanel" aria-labelledby="pills-disabled-tab" tabindex="0"></div>
+</div> -->
+  </div>
+ <!-- <div class="right"> <h3>kerala Gods own Country</h3></div> -->
+</nav>
+<div class="full">
+  <div class="full-1">
+ <h3 style="margin-left:40px; font-size: 50px; margin-top: 100px; color:white;">EXPLORE</h3>
+<h2 style="margin-left:40px; font-size: 75px; color:yellowgreen;">KERALA</h2>
+
+  <div>
+    <button  style="margin-left:50px; font-size: 10px; padding: 5px 15px; background-color: rgb(107, 220, 20); font-size: larger; border-radius: 20px; color: white;border: 2PX SOLID ;"  >EXPLORE</button>
+  <button  style=" font-size: 10px; padding: 5px 15px; background-color: rgb(245, 245, 245); font-size: larger; border-radius: 20px; color: rgb(50, 173, 5); border: 2PX solid;"  >OUR PACKAGE</button>
+</div>
+  </div>
+  </div>
+  <br>
+  <div  style=" background-color: whitesmoke; border-radius: 10px;">
+    <center><h3 style="color: darkgreen;">KERALA GODS OWN COUNTRY</h3></center>
+  <div style="display: flex;">
+    <div >
+        <p style="color:rgb(93, 150, 9); margin: 30px;">Kerala offers a perfect blend of natural beauty and cultural heritage.
+From misty green hill stations to peaceful backwaters, golden beaches, and rich wildlife forests — every corner of Kerala gives a unique travel experience.
+Whether you are an adventure seeker, nature lover, or someone looking for peace, Kerala welcomes you with unforgettable moments.Kerala offers a perfect blend of natural beauty and cultural heritage. From misty green hill stations to peaceful backwaters, golden beaches, and rich wildlife forests — every corner of Kerala gives a unique travel experience. Whether you are an adventure seeker, nature lover, or someone looking for peace, Kerala welcomes you with unforgettable moments.
+
+Explore the refreshing tea plantations of Munnar, enjoy serene houseboat cruises through the backwaters of Alleppey, relax on the sandy shores of Kovalam and Varkala, or experience thrilling wildlife adventures in Thekkady and Wayanad. Kerala’s landscapes are filled with breathtaking views, cool climates, waterfalls, rivers, and tropical greenery that attract travelers from all around the world.
+
+Known as “God’s Own Country,” Kerala is also famous for its rich traditions, colorful festivals, classical art forms, and delicious local cuisine. Visitors can enjoy authentic Kerala dishes, experience traditional Ayurvedic treatments, and witness cultural performances like Kathakali and Theyyam that reflect the state’s deep cultural roots.
+
+Kerala is not just a destination — it is an experience filled with peace, beauty, and unforgettable memories. From sunrise over misty mountains to sunset by the Arabian Sea, every journey through Kerala creates magical moments for travelers of all ages.
+
+The state offers something special in every season. During the monsoon, Kerala transforms into a lush green paradise, making it one of the best places for nature lovers and Ayurveda therapies. In winter, the cool climate and pleasant atmosphere make sightseeing and travel even more enjoyable. Families, couples, solo travelers, and adventure enthusiasts can all find unique experiences across the state.
+
+.</p>
+    </div>
+    <div class="i"><img src="https://briotravels.com/blog/wp-content/uploads/2026/01/Untitled-design-23-1020x700.png" alt="" width="500px" style="border-radius: 30px; margin-top: 20px;"></div>
+</div>
+</div>
+<br>
+  <h2 class="pp" style="text-align: center;">POPULAR DESTINATION</h2>
+  <br><br>
+  <div class="pop">
+<div class="d"><div><img src="https://cdn.getyourguide.com/img/location/540dc8b3d23da-m1409922156.jpg/88.jpg" alt=""></div><div class="text">KOCHI</div></div>
+<div class="d" ><div><img src="https://tse2.mm.bing.net/th/id/OIP.DNtf7BDfKtJN1iiv5cUjaAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></div><div class="text">MUNNAR</div></div>
+<div class="d" ><div><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/cc/95/14/alleppey-backwater-tour.jpg?w=1200&h=-1&s=1" alt=""></div><div class="text">ALLAPUZHA</div></div>
+<div class="d"><div><img src="https://tse1.mm.bing.net/th/id/OIP.IgRG5_vlIOFHeID2qSWp7AHaE6?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></div><div class="text">WAYANAD</div></div>
+<div class="d"><div> <img src="https://tse3.mm.bing.net/th/id/OIP.9t2s-_QxhxZm-W3rlfAEZAHaE6?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></div><div class="text">VARKALA</div></div>
+  </div>
+    <div><a href="destination.html"><center><button style=" margin: 20px; font-size: 10px; padding: 5px 15px; background-color: rgb(98, 229, 4); font-size: larger; border-radius: 20px; color: rgb(250, 255, 248); border: 2PX solid white;"   >VIEW ALL</button></center></a></div>
+  <br><br>
+  <h2 class="pp"  style="text-align: center; margin: auto;">POPULAR  PACKAGE</h2>
+  <br>
+  <div class="row row-cols-1 row-cols-md-4 g-4" style="margin: auto;">
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://4.bp.blogspot.com/-rKwlNmB5zTU/UzrsY_M1QTI/AAAAAAAAAIo/XHyjjpCa680/s1600/munnar-photo.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+         <h3 style="color: darkgreen;">Munnar Honeymoon Package</h3>
+        <h5 class="card-title">Duration: 3 Days / 2 Nights <br>
+Price: ₹4,999</h5></h5>
+        <p class="card-text">Enjoy the beauty of Munnar with green tea plantations, waterfalls and cool weather. </p>
+        <br><br>    
+        <a href="destination.html">  <center><button style=" font-size: 10px; padding: 5px 15px; background-color: rgb(107, 220, 20); font-size: larger; border-radius: 20px; color: white;border: 2PX SOLID ;">DETAILS</button></center></a>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://alleppeytrip.com/wp-content/uploads/2020/05/alleppey-trip-honeymoon-suit-scaled.jpg" class="card-img-top " alt="..." style="height: auto;">
+      <div class="card-body">
+<h3 style="color: darkgreen;">Alappuzha Houseboat Package</h3>
+        <h5 class="card-title">Duration: 2 Days / 1 Night <br>
+Price: ₹6,999</h5>
+         <p class="card-text">Experience Kerala’s famous backwaters with a luxury houseboat stay and traditional Kerala food.</p>
+         <br>
+      <a href="destination.html">  <center><button style=" font-size: 10px; padding: 5px 15px; background-color: rgb(107, 220, 20); font-size: larger; border-radius: 20px; color: white;border: 2PX SOLID ;">DETAILS</button></center></a>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://www.zuuzuuholidays.com/wp-content/uploads/2024/05/Wayanad-and-Ooty-Tour-packages.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h3 style="color: darkgreen;">Wayanad Adventure Trip</h3>
+        <h5 class="card-title">Duration: 4 Days / 3 Nights <br>
+Price: ₹5,999</h5>
+       <p class="card-text">Explore forests, waterfalls and trekking spots in Wayanad. Best for adventure travelers.</p>
+       <br><br><br>
+      <a href="destination.html">  <center><button style=" font-size: 10px; padding: 5px 15px; background-color: rgb(107, 220, 20); font-size: larger; border-radius: 20px; color: white;border: 2PX SOLID ;">DETAILS</button></center></a>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.RPhGUFhQM20lQGwmIfgjmgHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="...">
+      <div class="card-body">
+       <h3 style="color: darkgreen;">Kochi Heritage Tour</h3>
+        <h5 class="card-title">Duration: 2 Days / 1 Night <br>
+Price: ₹3,999</h5>
+        <p class="card-text">Discover the culture and history of Kochi with heritage sites, Chinese fishing nets and local markets.</p>
+        <br><br>
+      <a href="destination.html">  <center><button style=" font-size: 10px; padding: 5px 15px; background-color: rgb(107, 220, 20); font-size: larger; border-radius: 20px; color: white;border: 2PX SOLID ;">DETAILS</button></center></a>
+      </div>
+    </div>
+  </div>
+</div>
+<br><br>
+  
+<br><br><br>
+<hr>
+<br>
+<div style="display: flex; margin: auto;">
+<div style="margin: 10px;">
+  <center><h3 style="color: chartreuse;">Why Visit Kerala?</h3></center>
+<p style="">Kerala is one of the most beautiful tourist destinations in India, known as “God’s Own Country.” From peaceful backwaters and green tea plantations to beautiful beaches and waterfalls, Kerala offers unforgettable travel experiences for everyone. <br>
+
+<h5 style="color: darkgreen;">🌴 Beautiful Nature</h5> 
+Enjoy misty hills, forests, waterfalls and breathtaking landscapes across Kerala. <br>
+
+<h5 style="color: darkgreen;">🚤 Famous Backwaters</h5>
+Experience relaxing houseboat rides in Alappuzha and Kumarakom. <br>
+
+<h5 style="color: darkgreen;">🏖️ Stunning Beaches </h5>
+Visit beautiful beaches like Kovalam and Varkala with amazing sunset views. <br>
+
+<h5 style="color: darkgreen;">🍛 Delicious Kerala Food </h5>
+Taste authentic Kerala dishes including Sadya, seafood and Malabar biryani. <br>
+
+<h5 style="color: darkgreen;">🎭 Rich Culture & Traditions </h5>
+Discover Kathakali, Theyyam, boat races and colorful festivals. <br>
+
+<h5 style="color: darkgreen;">🛶 Adventure & Wildlife </h5>
+Enjoy trekking, camping, wildlife safari and adventure activities in Wayanad and Thekkady. <br>
+
+<h5 style="color: darkgreen;">❤️ Perfect Holiday Destination</h5>
+Kerala is ideal for family trips, honeymoon tours and nature vacations.</p></center>
+</div>
+<div style="margin: 50px;">
+  <div id="carouselExampleFade" class="carousel slide carousel-fade">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://wallpaperaccess.com/full/1635210.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://cdn.pixabay.com/photo/2016/01/14/03/25/sunset-1139293_1280.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://wallpapers.com/images/hd/kerala-pictures-85bh1nmwy0wrs569.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+ </div>
+</div>
+   <br>
+   <hr>
+   <!-- <div class="card" style="background-color: black; border:2px solid white;">
+  <div class="card-header" style="border: 2px solid white; color: rgb(101, 245, 6);">
+    Explore kerala with-us
+  </div>
+  <div class="card-body" style="border: 2px solid white; color: whitesmoke;">
+    <h5 class="card-title">KERALA TRAVELS</h5>
+    <p class="card-text">Explore the beauty of God’s Own Country with unforgettable travel experiences, peaceful backwaters, beautiful beaches and green hill stations. </p>
+    <a href="#" class="btn btn-primary">view all</a>
+  </div>
+</div> -->
+<!-- Footer Section -->
+<footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- Company Info -->
+      <div class="col-md-3 mb-4">
+        <h4 class="fw-bold">Book Your Journey</h4>
+        <p>
+          Your trusted travel partner for Flights, Buses, Trains, and Ships.
+          Easy booking and secure payments.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+          <li><a href="destination.html" class="text-light text-decoration-none">Destination</a></li>
+          <li><a href="ticket.html" class="text-light text-decoration-none">Ticket</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Travel Services</h5>
+        <ul class="list-unstyled">
+          <li>✈️ Flight Tickets</li>
+          <li>🚌 Bus Tickets</li>
+          <li>🚆 Train Tickets</li>
+          <li>🚢 Ship Tickets</li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Contact Us</h5>
+        <p>📍 Kerala, India</p>
+        <p>📞 +91 98765 43210</p>
+       
+
+        <!-- Social Icons -->
+        <div>
+          <a href="#" class="text-light me-3"><img width="25px" style="border-radius: 50%;" src="https://tse3.mm.bing.net/th/id/OIP.5NojcE8nyd8H5sIaE-KL_QHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""> Facebook</a><br>
+          <a href="#" class="text-light me-3"><img width="25px" style="border-radius: 50%;"  src="https://tse2.mm.bing.net/th/id/OIP.A_QLZ7Y9nBwaWnkhCbvGmQHaHZ?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""> Instagram</a><br>
+          <a href="#" class="text-light me-3"><img width="25px" style="border-radius: 50%;"  src="https://static.vecteezy.com/system/resources/previews/011/998/173/original/youtube-icon-free-vector.jpg" alt=""> Youtube</a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <!-- Bottom -->
+    <div class="text-center">
+      <p class="mb-0">
+        © 2026 Book Your Journey. All Rights Reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>   
+</body>
+</html>
